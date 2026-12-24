@@ -12,5 +12,5 @@ In this moment I'm working like a Full Stack Developer with programming language
 
 - Languages: Python, TypeScript, Go
 - Frameworks: React/React Native, Node.js, Electron, Express
-- Infrastructure: GCP, AWS, CouchBase, Docker, MongoDB
+- Infrastructure: GCP, AWS, Azure, CouchBase, Docker, MongoDB
 - Agile: Scrum
